@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="VIDYORA - Your Knowledge. Your Digital Library. Explore practical e-books for Ayurveda, exams, self development and language learning.">
+  <meta name="theme-color" content="#20153d">
+  <title>VIDYORA | Your Digital Library</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#" aria-label="VIDYORA home"><span class="brand-mark">V</span><span>VIDYORA<small>YOUR KNOWLEDGE. YOUR DIGITAL LIBRARY.</small></span></a>
+  <nav><a href="#books" data-en="Explore" data-te="పుస్తకాలు">Explore</a><a href="#how" data-en="How to buy" data-te="కొనుగోలు విధానం">How to buy</a><a href="#contact" data-en="Contact" data-te="సంప్రదించండి">Contact</a></nav>
+  <button id="langToggle" class="lang-btn" type="button">తెలుగు</button>
+</header>
+<main>
+  <section class="hero">
+    <div class="hero-copy">
+      <span class="eyebrow" data-en="A LITTLE KNOWLEDGE GOES A LONG WAY" data-te="జ్ఞానం మీ ప్రయాణానికి తోడుగా">A LITTLE KNOWLEDGE GOES A LONG WAY</span>
+      <h1 data-en="Read. Learn.<br>Grow with <em>VIDYORA.</em>" data-te="చదవండి. నేర్చుకోండి.<br><em>VIDYORA</em>తో ఎదగండి.">Read. Learn.<br>Grow with <em>VIDYORA.</em></h1>
+      <p data-en="Discover useful digital books for your studies, skills and everyday growth." data-te="మీ చదువు, నైపుణ్యాలు మరియు వ్యక్తిగత అభివృద్ధికి ఉపయోగపడే డిజిటల్ పుస్తకాలను కనుగొనండి.">Discover useful digital books for your studies, skills and everyday growth.</p>
+      <a class="primary-btn" href="#books" data-en="Explore e-books →" data-te="ఈ-బుక్స్ చూడండి →">Explore e-books →</a>
+    </div>
+    <div class="hero-art" aria-label="Illustration of a digital library">
+      <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+      <div class="book book-back">LEARN</div><div class="book book-mid">GROW</div><div class="book book-front"><b>V.</b><span>YOUR NEXT<br>CHAPTER<br>STARTS HERE</span></div>
+      <div class="spark s1">✦</div><div class="spark s2">✧</div><div class="spark s3">✦</div>
+    </div>
+  </section>
+
+  <section class="trust-strip"><span>✦ Digital learning</span><span>✦ Telugu + English</span><span>✦ Simple ordering</span><span>✦ Personal support</span></section>
+
+  <section id="books" class="catalog section-wrap">
+    <div class="section-heading"><div><span class="eyebrow" data-en="THE COLLECTION" data-te="మా పుస్తకాలు">THE COLLECTION</span><h2 data-en="Find your next read." data-te="మీ తదుపరి పుస్తకాన్ని ఎంచుకోండి.">Find your next read.</h2></div><p data-en="Practical knowledge, one download at a time." data-te="ప్రతి పుస్తకంతో కొత్త జ్ఞానం.">Practical knowledge, one download at a time.</p></div>
+    <div class="tools"><input id="searchInput" type="search" placeholder="Search e-books..." aria-label="Search e-books"><div id="filters" class="filters"></div></div>
+    <div id="bookGrid" class="book-grid"></div>
+    <p id="emptyState" class="empty hidden">No books found. Try another search.</p>
+  </section>
+
+  <section id="how" class="how-section">
+    <div class="section-wrap">
+      <span class="eyebrow" data-en="SIMPLE & PERSONAL" data-te="సులభమైన కొనుగోలు విధానం">SIMPLE & PERSONAL</span>
+      <h2 data-en="How ordering works" data-te="కొనుగోలు ఎలా చేయాలి">How ordering works</h2>
+      <div class="steps">
+        <article><b>01</b><h3 data-en="Choose a book" data-te="పుస్తకాన్ని ఎంచుకోండి">Choose a book</h3><p data-en="Browse the collection and tap Buy on the e-book you want." data-te="పుస్తకాల జాబితాలో మీకు కావలసిన పుస్తకాన్ని ఎంచుకుని Buy నొక్కండి.">Browse the collection and tap Buy on the e-book you want.</p></article>
+        <article><b>02</b><h3 data-en="Confirm on WhatsApp" data-te="WhatsAppలో నిర్ధారించండి">Confirm on WhatsApp</h3><p data-en="Send the pre-filled order message. We will share payment instructions." data-te="ముందుగా సిద్ధం చేసిన ఆర్డర్ సందేశాన్ని పంపండి. చెల్లింపు వివరాలు అందిస్తాము.">Send the pre-filled order message. We will share payment instructions.</p></article>
+        <article><b>03</b><h3 data-en="Receive your PDF" data-te="PDF పొందండి">Receive your PDF</h3><p data-en="After we verify payment, your e-book will be sent manually." data-te="చెల్లింపు నిర్ధారించిన తర్వాత మీ ఈ-బుక్‌ను మాన్యువల్‌గా పంపిస్తాము.">After we verify payment, your e-book will be sent manually.</p></article>
+      </div>
+      <p class="manual-note" data-en="Please pay only after receiving the order details directly from VIDYORA. Never share your UPI PIN or OTP." data-te="VIDYORA నుంచి ఆర్డర్ వివరాలు అందిన తర్వాత మాత్రమే చెల్లించండి. మీ UPI PIN లేదా OTP ఎవరితోనూ పంచుకోవద్దు.">Please pay only after receiving the order details directly from VIDYORA. Never share your UPI PIN or OTP.</p>
+    </div>
+  </section>
+
+  <section id="contact" class="contact section-wrap">
+    <div><span class="eyebrow" data-en="NEED A HAND?" data-te="సహాయం కావాలా?">NEED A HAND?</span><h2 data-en="Let's make learning easier." data-te="నేర్చుకోవడాన్ని సులభం చేద్దాం.">Let's make learning easier.</h2><p data-en="Questions about a book or your order? Message our team." data-te="పుస్తకం లేదా ఆర్డర్ గురించి సందేహాలున్నాయా? మాకు సందేశం పంపండి.">Questions about a book or your order? Message our team.</p></div>
+    <a id="contactWhatsApp" class="primary-btn" href="#" target="_blank" rel="noopener">Chat on WhatsApp ↗</a>
+  </section>
+</main>
+<footer><a class="brand footer-brand" href="#"><span class="brand-mark">V</span><span>VIDYORA<small>YOUR KNOWLEDGE. YOUR DIGITAL LIBRARY.</small></span></a><p>© <span id="year"></span> VIDYORA. All rights reserved.</p><p class="disclaimer">E-books are digital products. Please review the description before ordering.</p></footer>
+<script src="config.js"></script><script src="app.js"></script>
+</body></html>
